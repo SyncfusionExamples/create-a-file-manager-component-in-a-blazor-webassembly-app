@@ -16,7 +16,6 @@ This sample demonstrates how to create and configure the Syncfusion [Blazor File
 Ensure the following requirements are met before running this project:
 - Visual Studio 2022 or Visual Studio Code
 - .NET 10 SDK
-- A Syncfusion license key. Register it at startup with `SyncfusionLicenseProvider.RegisterLicense` to remove the trial banner. Refer to the [Syncfusion license key documentation](https://help.syncfusion.com/common/essential-studio/licensing/overview).
 
 ## Installation
 
@@ -72,7 +71,7 @@ dotnet run
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- Official documentation: [Blazor File Manager getting started documentation](https://blazor.syncfusion.com/documentation/file-manager/getting-started-with-web-app)
+- Official documentation: [Blazor File Manager getting started documentation](https://help.syncfusion.com/file-manager-sdk/blazor/getting-started-with-web-app)
 
 ## License
 
